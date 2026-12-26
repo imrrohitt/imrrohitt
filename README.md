@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I'm a **GenAI Engineer & AI Tech Lead** with **3.7+ years** architecting and shipping production-grade AI systems at enterprise scale. I specialize in the full Generative AI & ML stack — from LLM fine-tuning and RAG pipelines to real-time voice AI and multi-agent orchestration.
+I'm a **GenAI Engineer & AI Tech Lead** with **4+ years** architecting and shipping production-grade AI systems at enterprise scale. I specialize in the full Generative AI & ML stack — from LLM fine-tuning and RAG pipelines to real-time voice AI and multi-agent orchestration.
 
 **What I've delivered:**
 - 🤖 **120k+** monthly AI interactions at **98%** intent accuracy across **150k+** active users
